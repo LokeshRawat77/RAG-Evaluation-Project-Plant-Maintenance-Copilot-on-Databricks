@@ -1,4 +1,8 @@
-MaintAssist: README 
+# MaintAssist
+
+<p align="center">
+  <img src="docs/maintassist-banner.svg" alt="MaintAssist project overview with a plant-maintenance question, safety-first answer, and source citations" width="1200">
+</p>
 
 Plant maintenance copilot for Apex Precision Components. Technicians ask questions in plain English and get cited answers.
 

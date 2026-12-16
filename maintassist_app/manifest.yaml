@@ -1,0 +1,3 @@
+version: 1
+name: "MaintAssist Copilot"
+description: "Plant maintenance copilot with SQL tools, grounded RAG, alarm lookups, and source citations."
